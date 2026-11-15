@@ -1,0 +1,234 @@
+/* =================================
+   APLIKASI KASIR
+   ================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Warna latar utama */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #D3968C;
+    color: #49332F;
+    min-height: 100vh;
+    padding: 45px 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+}
+
+/* Header */
+
+header {
+    margin-bottom: 28px;
+}
+
+.subtitle {
+    color: #FFF5EF;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2.5px;
+    margin-bottom: 12px;
+}
+
+header h1 {
+    color: #FFFFFF;
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+header p:last-child {
+    color: #FFF4ED;
+    font-size: 14px;
+}
+
+/* Susunan kalkulator dan ketentuan */
+
+main {
+    display: grid;
+    grid-template-columns: 1.5fr 0.85fr;
+    gap: 20px;
+    align-items: stretch;
+}
+
+/* Kotak kalkulator */
+
+.calculator {
+    background-color: #FFFFFF;
+    border-radius: 15px;
+    padding: 27px;
+    box-shadow: 0 5px 15px rgba(73, 51, 47, 0.08);
+}
+
+.calculator h2 {
+    color: #49332F;
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.calculator > p {
+    color: #8B7770;
+    font-size: 13px;
+    margin-bottom: 22px;
+}
+
+/* Input */
+
+label {
+    display: block;
+    color: #806A63;
+    font-size: 13px;
+    margin-bottom: 9px;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #E5DCD6;
+    border-radius: 8px;
+    background-color: #F7F4F0;
+    color: #49332F;
+    font-size: 15px;
+    outline: none;
+    margin-bottom: 14px;
+}
+
+input:focus {
+    border-color: #D3968C;
+}
+
+/* Tombol */
+
+button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    background-color: #D3968C;
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background-color: #B97970;
+}
+
+/* Hasil perhitungan */
+
+.result {
+    background-color: #F7F4F0;
+    border-radius: 10px;
+    padding: 19px;
+    margin-top: 23px;
+}
+
+.result-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 15px;
+    font-size: 13px;
+    color: #806A63;
+}
+
+.result-row strong {
+    color: #49332F;
+}
+
+.discount {
+    color: #A46E64 !important;
+}
+
+/* Total pembayaran */
+
+.total {
+    border-top: 1px solid #E5DCD6;
+    padding-top: 16px;
+    margin-top: 17px;
+}
+
+.total span {
+    color: #806A63;
+    font-size: 13px;
+}
+
+.total h2 {
+    color: #49332F;
+    font-size: 25px;
+    margin-top: 9px;
+}
+
+/* Ketentuan diskon */
+
+.rules {
+    background-color: #F0EFEB;
+    border-radius: 15px;
+    padding: 24px;
+    box-shadow: 0 5px 15px rgba(73, 51, 47, 0.06);
+}
+
+.rules h2 {
+    color: #49332F;
+    font-size: 19px;
+    margin-bottom: 22px;
+}
+
+.rule-row {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    padding: 14px 12px;
+    border-bottom: 1px solid #DDD9D2;
+    color: #806A63;
+    font-size: 12px;
+}
+
+.rule-row strong {
+    color: #49332F;
+    font-size: 20px;
+}
+
+.rule-row:last-child {
+    border-bottom: none;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    color: #FFF4ED;
+    font-size: 12px;
+    margin-top: 25px;
+}
+
+/* Tampilan layar kecil */
+
+@media (max-width: 650px) {
+
+    body {
+        padding: 25px 15px;
+    }
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    main {
+        grid-template-columns: 1fr;
+    }
+
+    .calculator,
+    .rules {
+        padding: 20px;
+    }
+
+}
